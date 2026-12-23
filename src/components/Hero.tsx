@@ -12,6 +12,7 @@ import {
   Wallet,
 } from 'lucide-react';
 import { siteConfig } from '../config/site';
+import { assetPath } from '../lib/asset';
 import { StorePreview } from './StorePreview';
 
 const TILT_RESET = { rx: '0deg', ry: '0deg' };
@@ -130,7 +131,7 @@ export function Hero() {
                     </div>
                     <div className="hp-img">
                       <img
-                        src={preview.heroImage}
+                        src={assetPath(preview.heroImage)}
                         alt=""
                         width={880}
                         height={1184}

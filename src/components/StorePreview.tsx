@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import type { PortfolioStore, StoreTheme } from '../config/site';
+import { assetPath } from '../lib/asset';
 
 const themeIcons: Record<StoreTheme, LucideIcon> = {
   fashion: Shirt,
@@ -83,7 +84,7 @@ export function StorePreview({ store, priority = false }: StorePreviewProps) {
         <div className="shop-media">
           <div className="shop-media-frame">
             <img
-              src={preview.heroImage}
+              src={assetPath(preview.heroImage)}
               alt=""
               width={880}
               height={1184}
@@ -106,7 +107,7 @@ export function StorePreview({ store, priority = false }: StorePreviewProps) {
         {preview.products.map((product) => (
           <div className="shop-product" key={product.name}>
             <img
-              src={product.image}
+              src={assetPath(product.image)}
               alt=""
               width={880}
               height={1184}
